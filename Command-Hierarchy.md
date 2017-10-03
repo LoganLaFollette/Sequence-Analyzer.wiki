@@ -1,1 +1,1 @@
-![](https://github.com/LoganLaFollette/Sequence-Analyzer/FinalCommandHierarchy.png)
+![](FinalCommandHierarchy.png)
